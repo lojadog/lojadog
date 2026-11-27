@@ -24,9 +24,9 @@ export default async function handler(req, res) {
       error: 'Checkout setup is incomplete. Configure Stripe, the store URL, shipping rate, and delivery countries in Vercel.'
     });
   }
-  if (!/^sk_(test|live)_/.test(secretKey)) {
-    return reply(res, 503, { error: 'The Stripe secret key is invalid.' });
-  }
+if (!/^(sk|rk)_(test|live)_/.test(secretKey)) {
+  return reply(res, 503, { error: 'The Stripe secret key is invalid.' });
+}
 
   let baseUrl;
   try {
