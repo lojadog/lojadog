@@ -1,0 +1,676 @@
+{
+    "3256805080305360":  {
+                             "gallery":  [
+                                             {
+                                                 "src":  "assets/produtos/3256805080305360-full.jpg",
+                                                 "alt":  "Fleece vest overview with several colors"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805080305360-gallery-2.jpg",
+                                                 "alt":  "Cyan fleece vest worn by a dog outdoors"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805080305360-gallery-3.jpg",
+                                                 "alt":  "Blue fleece vest worn by a dog"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805080305360-gallery-4.jpg",
+                                                 "alt":  "Fleece vests worn by several small dogs"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805080305360-color-black.png",
+                                                 "alt":  "Black fleece vest with D-ring"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805080305360-color-brown.png",
+                                                 "alt":  "Brown fleece vest with D-ring"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805080305360-color-red.png",
+                                                 "alt":  "Red fleece vest with D-ring"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805080305360-color-purple.png",
+                                                 "alt":  "Purple fleece vest with D-ring"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805080305360-color-cyan.png",
+                                                 "alt":  "Cyan fleece vest with D-ring"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805080305360-color-pink.png",
+                                                 "alt":  "Pink fleece vest with D-ring"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805080305360-color-blue.png",
+                                                 "alt":  "Blue fleece vest with D-ring"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805080305360-color-gray.png",
+                                                 "alt":  "Gray fleece vest with D-ring"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805080305360-color-green.png",
+                                                 "alt":  "Green fleece vest with D-ring"
+                                             }
+                                         ],
+                             "colors":  [
+                                            {
+                                                "name":  "Black",
+                                                "hex":  "#252525",
+                                                "photoIndex":  4,
+                                                "image":  "assets/produtos/3256805080305360-color-black.png"
+                                            },
+                                            {
+                                                "name":  "Brown",
+                                                "hex":  "#65584c",
+                                                "photoIndex":  5,
+                                                "image":  "assets/produtos/3256805080305360-color-brown.png"
+                                            },
+                                            {
+                                                "name":  "Red",
+                                                "hex":  "#ba182c",
+                                                "photoIndex":  6,
+                                                "image":  "assets/produtos/3256805080305360-color-red.png"
+                                            },
+                                            {
+                                                "name":  "Purple",
+                                                "hex":  "#a664b4",
+                                                "photoIndex":  7,
+                                                "image":  "assets/produtos/3256805080305360-color-purple.png"
+                                            },
+                                            {
+                                                "name":  "Cyan",
+                                                "hex":  "#29acb8",
+                                                "photoIndex":  8,
+                                                "image":  "assets/produtos/3256805080305360-color-cyan.png"
+                                            },
+                                            {
+                                                "name":  "Pink",
+                                                "hex":  "#d93c93",
+                                                "photoIndex":  9,
+                                                "image":  "assets/produtos/3256805080305360-color-pink.png"
+                                            },
+                                            {
+                                                "name":  "Blue",
+                                                "hex":  "#2574c6",
+                                                "photoIndex":  10,
+                                                "image":  "assets/produtos/3256805080305360-color-blue.png"
+                                            },
+                                            {
+                                                "name":  "Gray",
+                                                "hex":  "#a5a5a5",
+                                                "photoIndex":  11,
+                                                "image":  "assets/produtos/3256805080305360-color-gray.png"
+                                            },
+                                            {
+                                                "name":  "Green",
+                                                "hex":  "#67ac78",
+                                                "photoIndex":  12,
+                                                "image":  "assets/produtos/3256805080305360-color-green.png"
+                                            }
+                                        ],
+                             "sizes":  [
+                                           {
+                                               "name":  "S",
+                                               "chest":  34,
+                                               "neck":  30,
+                                               "back":  26
+                                           },
+                                           {
+                                               "name":  "M",
+                                               "chest":  40,
+                                               "neck":  36,
+                                               "back":  30
+                                           },
+                                           {
+                                               "name":  "L",
+                                               "chest":  48,
+                                               "neck":  42,
+                                               "back":  36
+                                           },
+                                           {
+                                               "name":  "XL",
+                                               "chest":  54,
+                                               "neck":  48,
+                                               "back":  40
+                                           }
+                                       ],
+                             "colorImageSource":  "https://giftypaw.com/products/warm-fleece-dogs-clothes"
+                         },
+    "3256805058141537":  {
+                             "gallery":  [
+                                             {
+                                                 "src":  "assets/produtos/3256805058141537-full.jpg",
+                                                 "alt":  "Breathable Mesh Harness and Leash Set - product photo 1"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805058141537-photo-2.jpg",
+                                                 "alt":  "Breathable Mesh Harness and Leash Set - product photo 2"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805058141537-photo-3.jpg",
+                                                 "alt":  "Breathable Mesh Harness and Leash Set - product photo 3"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805058141537-photo-4.jpg",
+                                                 "alt":  "Breathable Mesh Harness and Leash Set - product photo 4"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805058141537-photo-5.jpg",
+                                                 "alt":  "Breathable Mesh Harness and Leash Set - product photo 5"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805058141537-photo-6.jpg",
+                                                 "alt":  "Breathable Mesh Harness and Leash Set - product photo 6"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805058141537-color-pink.jpg",
+                                                 "alt":  "Breathable Mesh Harness and Leash Set - Pink"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805058141537-color-black.jpg",
+                                                 "alt":  "Breathable Mesh Harness and Leash Set - Black"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805058141537-color-cyan.jpg",
+                                                 "alt":  "Breathable Mesh Harness and Leash Set - Cyan"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805058141537-color-red.jpg",
+                                                 "alt":  "Breathable Mesh Harness and Leash Set - Red"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805058141537-color-yellow.jpg",
+                                                 "alt":  "Breathable Mesh Harness and Leash Set - Yellow"
+                                             }
+                                         ],
+                             "colors":  [
+                                            {
+                                                "name":  "Pink",
+                                                "photoIndex":  6,
+                                                "image":  "assets/produtos/3256805058141537-color-pink.jpg"
+                                            },
+                                            {
+                                                "name":  "Black",
+                                                "photoIndex":  7,
+                                                "image":  "assets/produtos/3256805058141537-color-black.jpg"
+                                            },
+                                            {
+                                                "name":  "Cyan",
+                                                "photoIndex":  8,
+                                                "image":  "assets/produtos/3256805058141537-color-cyan.jpg"
+                                            },
+                                            {
+                                                "name":  "Red",
+                                                "photoIndex":  9,
+                                                "image":  "assets/produtos/3256805058141537-color-red.jpg"
+                                            },
+                                            {
+                                                "name":  "Yellow",
+                                                "photoIndex":  10,
+                                                "image":  "assets/produtos/3256805058141537-color-yellow.jpg"
+                                            }
+                                        ],
+                             "colorImageSource":  "https://infinite-stores.com/product/dog-harness-leash-set-for-small-dogs-adjustable-puppy-cat-harness-vest-french-bulldog-chihuahua-pug-outdoor-walking-lead-leash/"
+                         },
+    "3256804355201336":  {
+                             "gallery":  [
+                                             {
+                                                 "src":  "assets/produtos/3256804355201336-full.jpg",
+                                                 "alt":  "Winter Baseball Jacket for Dogs - product photo 1"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804355201336-photo-2.jpg",
+                                                 "alt":  "Winter Baseball Jacket for Dogs - product photo 2"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804355201336-photo-3.jpg",
+                                                 "alt":  "Winter Baseball Jacket for Dogs - product photo 3"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804355201336-photo-4.jpg",
+                                                 "alt":  "Winter Baseball Jacket for Dogs - product photo 4"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804355201336-photo-5.jpg",
+                                                 "alt":  "Winter Baseball Jacket for Dogs - product photo 5"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804355201336-photo-6.jpg",
+                                                 "alt":  "Winter Baseball Jacket for Dogs - product photo 6"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804355201336-color-red.webp",
+                                                 "alt":  "Winter Baseball Jacket for Dogs - Red"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804355201336-color-black.webp",
+                                                 "alt":  "Winter Baseball Jacket for Dogs - Black"
+                                             }
+                                         ],
+                             "colors":  [
+                                            {
+                                                "name":  "Red",
+                                                "photoIndex":  6,
+                                                "image":  "assets/produtos/3256804355201336-color-red.webp"
+                                            },
+                                            {
+                                                "name":  "Black",
+                                                "photoIndex":  7,
+                                                "image":  "assets/produtos/3256804355201336-color-black.webp"
+                                            }
+                                        ],
+                             "colorImageSource":  "https://mossroze.com/products/baseball-dog-jacket-warm-winter-pet-sweatshirt-for-small-medium-dogs-french-bulldog-chihuahua-pug-puppy-coat"
+                         },
+    "3256804150895468":  {
+                             "gallery":  [
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-source-7.jpg",
+                                                 "alt":  "Black knitted turtleneck pet sweater"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-source-10.jpg",
+                                                 "alt":  "Pink knitted turtleneck pet sweater"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-source-11.jpg",
+                                                 "alt":  "Beige knitted turtleneck pet sweater"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-source-9.jpg",
+                                                 "alt":  "Red knitted turtleneck pet sweater"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-source-12.jpg",
+                                                 "alt":  "Mauve knitted turtleneck pet sweater"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-source-8.jpg",
+                                                 "alt":  "Gray knitted turtleneck pet sweater"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-source-5.jpg",
+                                                 "alt":  "Cyan knitted turtleneck pet sweater"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-source-6.jpg",
+                                                 "alt":  "Cream knitted turtleneck pet sweater"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-full.jpg",
+                                                 "alt":  "Knitted Turtleneck Pet Sweater - product photo 1"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-photo-2.jpg",
+                                                 "alt":  "Knitted Turtleneck Pet Sweater - product photo 2"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-photo-3.jpg",
+                                                 "alt":  "Knitted Turtleneck Pet Sweater - product photo 3"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-photo-4.jpg",
+                                                 "alt":  "Knitted Turtleneck Pet Sweater - product photo 4"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-photo-5.jpg",
+                                                 "alt":  "Knitted Turtleneck Pet Sweater - product photo 5"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-photo-6.jpg",
+                                                 "alt":  "Knitted Turtleneck Pet Sweater - product photo 6"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-source-1.jpg",
+                                                 "alt":  "Knitted pet sweater - product detail 1"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-source-2.jpg",
+                                                 "alt":  "Knitted pet sweater - product detail 2"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-source-3.jpg",
+                                                 "alt":  "Knitted pet sweater - product detail 3"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-source-4.jpg",
+                                                 "alt":  "Knitted pet sweater - product detail 4"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-reference-1.webp",
+                                                 "alt":  "Dog wearing the pink knitted sweater with other color options"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-reference-2.webp",
+                                                 "alt":  "Knitted sweater colors shown together"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256804150895468-reference-4.webp",
+                                                 "alt":  "Dog wearing the cream knitted sweater with other color options"
+                                             }
+                                         ],
+                             "colors":  [
+                                            {
+                                                "name":  "Black",
+                                                "supplierColor":  "black",
+                                                "image":  "assets/produtos/3256804150895468-source-7.jpg",
+                                                "photoIndex":  0
+                                            },
+                                            {
+                                                "name":  "Pink",
+                                                "supplierColor":  "Pink",
+                                                "image":  "assets/produtos/3256804150895468-source-10.jpg",
+                                                "photoIndex":  1
+                                            },
+                                            {
+                                                "name":  "Beige",
+                                                "supplierColor":  "Khaki",
+                                                "image":  "assets/produtos/3256804150895468-source-11.jpg",
+                                                "photoIndex":  2
+                                            },
+                                            {
+                                                "name":  "Red",
+                                                "supplierColor":  "Wine Red",
+                                                "image":  "assets/produtos/3256804150895468-source-9.jpg",
+                                                "photoIndex":  3
+                                            },
+                                            {
+                                                "name":  "Mauve",
+                                                "supplierColor":  "Pink color",
+                                                "image":  "assets/produtos/3256804150895468-source-12.jpg",
+                                                "photoIndex":  4
+                                            },
+                                            {
+                                                "name":  "Gray",
+                                                "supplierColor":  "Dark gray",
+                                                "image":  "assets/produtos/3256804150895468-source-8.jpg",
+                                                "photoIndex":  5
+                                            },
+                                            {
+                                                "name":  "Cyan",
+                                                "supplierColor":  "Sky Blue",
+                                                "image":  "assets/produtos/3256804150895468-source-5.jpg",
+                                                "photoIndex":  6
+                                            },
+                                            {
+                                                "name":  "Cream",
+                                                "supplierColor":  "White",
+                                                "image":  "assets/produtos/3256804150895468-source-6.jpg",
+                                                "photoIndex":  7
+                                            }
+                                        ],
+                             "colorColumns":  8,
+                             "sizes":  [
+                                           {
+                                               "name":  "S"
+                                           },
+                                           {
+                                               "name":  "M"
+                                           },
+                                           {
+                                               "name":  "L"
+                                           },
+                                           {
+                                               "name":  "XL"
+                                           }
+                                       ],
+                             "colorImageSource":  "https://mypetoutfits.com/products/dog-clothes-sweaters",
+                             "additionalImageSource":  "https://itrendee.com/products/turtleneck-dog-sweater-for-small-dogs-knitted-warm-for-puppy-chihuahua-yorkie"
+                         },
+    "3256805747833437":  {
+                             "gallery":  [
+                                             {
+                                                 "src":  "assets/produtos/3256805747833437-photo-1.webp",
+                                                 "alt":  "Soft fleece dog vest - product photo 1"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805747833437-photo-2.webp",
+                                                 "alt":  "Pug wearing the blue fleece vest on a gray pet bed"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805747833437-photo-3.webp",
+                                                 "alt":  "Soft fleece dog vest - product photo 3"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805747833437-photo-4.webp",
+                                                 "alt":  "Soft fleece dog vest - product photo 4"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805747833437-photo-5.webp",
+                                                 "alt":  "Soft fleece dog vest - product photo 5"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805747833437-photo-6.webp",
+                                                 "alt":  "Fleece vest size chart with chest, neck and back measurements"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805747833437-photo-7.webp",
+                                                 "alt":  "Blue fleece dog vest on a mannequin"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805747833437-photo-8.webp",
+                                                 "alt":  "Gray fleece dog vest on a mannequin"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805747833437-photo-9.webp",
+                                                 "alt":  "Purple fleece dog vest on a mannequin"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805747833437-photo-10.webp",
+                                                 "alt":  "Cyan fleece dog vest on a mannequin"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805747833437-photo-11.webp",
+                                                 "alt":  "Green fleece dog vest on a mannequin"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805747833437-photo-12.webp",
+                                                 "alt":  "Red fleece dog vest on a mannequin"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805747833437-photo-13.webp",
+                                                 "alt":  "Black fleece dog vest on a mannequin"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805747833437-photo-14.webp",
+                                                 "alt":  "Blue fleece dog vest on a mannequin"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805747833437-photo-15.webp",
+                                                 "alt":  "Pink fleece dog vest on a mannequin"
+                                             }
+                                         ],
+                             "colors":  [
+                                            {
+                                                "name":  "Blue",
+                                                "supplierColor":  "Blue Copy",
+                                                "image":  "assets/produtos/3256805747833437-photo-7.webp",
+                                                "photoIndex":  6
+                                            },
+                                            {
+                                                "name":  "Red",
+                                                "supplierColor":  "Red",
+                                                "image":  "assets/produtos/3256805747833437-photo-12.webp",
+                                                "photoIndex":  11
+                                            },
+                                            {
+                                                "name":  "Black",
+                                                "supplierColor":  "Black",
+                                                "image":  "assets/produtos/3256805747833437-photo-13.webp",
+                                                "photoIndex":  12
+                                            },
+                                            {
+                                                "name":  "Pink",
+                                                "supplierColor":  "Pink",
+                                                "image":  "assets/produtos/3256805747833437-photo-15.webp",
+                                                "photoIndex":  14
+                                            },
+                                            {
+                                                "name":  "Purple",
+                                                "supplierColor":  "Purple",
+                                                "image":  "assets/produtos/3256805747833437-photo-9.webp",
+                                                "photoIndex":  8
+                                            },
+                                            {
+                                                "name":  "Gray",
+                                                "supplierColor":  "Grey",
+                                                "image":  "assets/produtos/3256805747833437-photo-8.webp",
+                                                "photoIndex":  7
+                                            },
+                                            {
+                                                "name":  "Cyan",
+                                                "supplierColor":  "Cyan",
+                                                "image":  "assets/produtos/3256805747833437-photo-10.webp",
+                                                "photoIndex":  9
+                                            },
+                                            {
+                                                "name":  "Green",
+                                                "supplierColor":  "Green",
+                                                "image":  "assets/produtos/3256805747833437-photo-11.webp",
+                                                "photoIndex":  10
+                                            },
+                                            {
+                                                "name":  "Blue",
+                                                "supplierColor":  "Blue",
+                                                "image":  "assets/produtos/3256805747833437-photo-14.webp",
+                                                "photoIndex":  13
+                                            }
+                                        ],
+                             "sizes":  [
+                                           {
+                                               "name":  "S",
+                                               "chest":  37,
+                                               "neck":  34,
+                                               "back":  26
+                                           },
+                                           {
+                                               "name":  "M",
+                                               "chest":  43,
+                                               "neck":  38,
+                                               "back":  29
+                                           },
+                                           {
+                                               "name":  "L",
+                                               "chest":  50,
+                                               "neck":  42,
+                                               "back":  34
+                                           },
+                                           {
+                                               "name":  "XL",
+                                               "chest":  60,
+                                               "neck":  46,
+                                               "back":  39
+                                           }
+                                       ],
+                             "colorColumns":  9,
+                             "defaultPhotoIndex":  1,
+                             "colorImageSource":  "https://mypetdollar.fr/products/winter-dog-clothes-soft-fleece-chihuahua-jacket-french-bulldog-coat-for-small-medium-dog-cat-warm-vest-puppy-pug-pet-apparel-mypetdollar-fr",
+                             "sizeGuideNote":  "Measure your pet\u0027s chest, neck and back before choosing a size. If your pet is between two sizes, choose the larger size."
+                         },
+    "3256805871536311":  {
+                             "gallery":  [
+                                             {
+                                                 "src":  "assets/produtos/3256805871536311-full.png",
+                                                 "alt":  "Red and black winter jumpsuits with hood and lining"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805871536311-perry-3.jpg",
+                                                 "alt":  "Front view of red and black hooded jumpsuits"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805871536311-yahoo-15.jpg",
+                                                 "alt":  "White dog wearing the pink jumpsuit - gallery sample"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805871536311-yahoo-11.jpg",
+                                                 "alt":  "Warm lining inside the red jumpsuit"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805871536311-yahoo-3.jpg",
+                                                 "alt":  "Red winter jumpsuit on a mannequin"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805871536311-yahoo-2.jpg",
+                                                 "alt":  "Black winter jumpsuit on a mannequin"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805871536311-perry-1.jpg",
+                                                 "alt":  "Dogs wearing the red and black jumpsuits"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805871536311-perry-2.jpg",
+                                                 "alt":  "Front view of dogs wearing the red and black jumpsuits"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805871536311-perry-4.jpg",
+                                                 "alt":  "Rear view of a dog wearing the red jumpsuit"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805871536311-perry-5.jpg",
+                                                 "alt":  "Hood and adjustable waist details on red and black jumpsuits"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805871536311-perry-6.jpg",
+                                                 "alt":  "Rear view of dogs wearing the red and black jumpsuits"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805871536311-yahoo-10.jpg",
+                                                 "alt":  "Reflective trim on the black jumpsuit"
+                                             },
+                                             {
+                                                 "src":  "assets/produtos/3256805871536311-yahoo-18.jpg",
+                                                 "alt":  "Reflective trim on the pink gallery sample"
+                                             }
+                                         ],
+                             "colors":  [
+                                            {
+                                                "name":  "Red",
+                                                "image":  "assets/produtos/3256805871536311-yahoo-3.jpg",
+                                                "photoIndex":  4
+                                            },
+                                            {
+                                                "name":  "Black",
+                                                "image":  "assets/produtos/3256805871536311-yahoo-2.jpg",
+                                                "photoIndex":  5
+                                            }
+                                        ],
+                             "sizes":  [
+                                           {
+                                               "name":  "S",
+                                               "chest":  32,
+                                               "neck":  23,
+                                               "back":  20
+                                           },
+                                           {
+                                               "name":  "M",
+                                               "chest":  37,
+                                               "neck":  26,
+                                               "back":  25
+                                           },
+                                           {
+                                               "name":  "L",
+                                               "chest":  42,
+                                               "neck":  29,
+                                               "back":  30
+                                           },
+                                           {
+                                               "name":  "XL",
+                                               "chest":  47,
+                                               "neck":  32,
+                                               "back":  35
+                                           },
+                                           {
+                                               "name":  "2XL",
+                                               "chest":  52,
+                                               "neck":  35,
+                                               "back":  40
+                                           }
+                                       ],
+                             "defaultPhotoIndex":  2,
+                             "requireColorSelection":  true,
+                             "colorImageSource":  "https://store.shopping.yahoo.co.jp/sunshinesibata/xt23059.html",
+                             "sizeGuideSource":  "https://www.perry-dog.jp/item/238",
+                             "sizeGuideNote":  "Measure your pet\u0027s chest, neck and back before choosing a size. Compare the measurements with the guide."
+                         }
+}
