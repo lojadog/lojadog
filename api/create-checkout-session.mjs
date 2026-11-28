@@ -1,4 +1,6 @@
 import { products } from './products.mjs';
+import { randomUUID } from 'node:crypto';
+import { insertOrder } from './lib/orders.mjs';
 
 const catalog = new Map(products.map((product) => [product.id, product]));
 const UNIT_AMOUNT = 1999;
@@ -19,14 +21,16 @@ export default async function handler(req, res) {
   const allowedCountries = (process.env.SHIPPING_ALLOWED_COUNTRIES || '')
     .split(',').map((country) => country.trim().toUpperCase()).filter(Boolean);
 
-  if (!secretKey || !storeUrl || !shippingRate || !allowedCountries.length) {
+  if (!secretKey || !storeUrl || !shippingRate || !allowedCountries.length || !process.env.STRIPE_WEBHOOK_SECRET ||
+      !process.env.SUPABASE_URL ||
+      !(process.env.SUPABASE_SECRET_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY)) {
     return reply(res, 503, {
-      error: 'Checkout setup is incomplete. Configure Stripe, the store URL, shipping rate, and delivery countries in Vercel.'
+      error: 'Checkout setup is incomplete. Configure Stripe, shipping, and the order database in Vercel.'
     });
   }
-if (!/^(sk|rk)_(test|live)_/.test(secretKey)) {
-  return reply(res, 503, { error: 'The Stripe secret key is invalid.' });
-}
+  if (!/^(sk|rk)_(test|live)_/.test(secretKey)) {
+    return reply(res, 503, { error: 'The Stripe secret key is invalid.' });
+  }
 
   let baseUrl;
   try {
@@ -42,7 +46,10 @@ if (!/^(sk|rk)_(test|live)_/.test(secretKey)) {
   }
 
   const form = new URLSearchParams();
+  const orderId = randomUUID();
   form.set('mode', 'payment');
+  form.set('client_reference_id', orderId);
+  form.set('metadata[order_id]', orderId);
   form.set('success_url', `${baseUrl.origin}/?checkout=success&session_id={CHECKOUT_SESSION_ID}`);
   form.set('cancel_url', `${baseUrl.origin}/?checkout=cancel`);
   form.set('billing_address_collection', 'required');
@@ -52,6 +59,7 @@ if (!/^(sk|rk)_(test|live)_/.test(secretKey)) {
   });
   form.set('shipping_options[0][shipping_rate]', shippingRate);
   form.set('phone_number_collection[enabled]', 'true');
+  const orderItems = [];
 
   for (const [index, item] of items.entries()) {
     const product = item && catalog.get(String(item.id));
@@ -61,8 +69,10 @@ if (!/^(sk|rk)_(test|live)_/.test(secretKey)) {
     }
     const color = typeof item.color === 'string' ? item.color : '';
     const size = typeof item.size === 'string' ? item.size : '';
-    if ((product.colors.length ? !product.colors.includes(color) : Boolean(color)) ||
-        (product.sizes.length ? !product.sizes.includes(size) : Boolean(size))) {
+    const colors = product.colors.filter((value) => typeof value === 'string');
+    const sizes = product.sizes.filter((value) => typeof value === 'string');
+    if ((colors.length ? !colors.includes(color) : Boolean(color)) ||
+        (sizes.length ? !sizes.includes(size) : Boolean(size))) {
       return reply(res, 400, { error: 'A selected color or size is not available. Please choose it again.' });
     }
 
@@ -76,6 +86,15 @@ if (!/^(sk|rk)_(test|live)_/.test(secretKey)) {
     if (color || size) {
       form.set(`${prefix}[price_data][product_data][metadata][variant]`, [color, size].filter(Boolean).join(' / '));
     }
+    orderItems.push({
+      product_id: product.id,
+      name: product.name,
+      unit_amount: UNIT_AMOUNT,
+      quantity,
+      color: color || null,
+      size: size || null,
+      line_total: UNIT_AMOUNT * quantity
+    });
   }
 
   try {
@@ -91,6 +110,19 @@ if (!/^(sk|rk)_(test|live)_/.test(secretKey)) {
     if (!stripeResponse.ok || !session.url) {
       console.error('Stripe Checkout session could not be created:', session.error?.type || stripeResponse.status);
       return reply(res, 502, { error: 'Stripe could not start checkout. Please check the store payment settings.' });
+    }
+    try {
+      await insertOrder({
+        id: orderId,
+        stripe_checkout_session_id: session.id,
+        status: 'pending',
+        currency: 'usd',
+        amount_total: orderItems.reduce((sum, item) => sum + item.line_total, 0),
+        items: orderItems
+      });
+    } catch (error) {
+      console.error('Could not save pending order:', error.message);
+      return reply(res, 503, { error: 'The order system is temporarily unavailable. Please try again later.' });
     }
     return reply(res, 200, { url: session.url });
   } catch (error) {
